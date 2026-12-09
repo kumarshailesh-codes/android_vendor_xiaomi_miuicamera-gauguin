@@ -124,6 +124,7 @@ cc_prebuilt_library_shared {
                 "proprietary/system/lib64/libcamera_algoup_jni.xiaomi.so",
             ],
             shared_libs: [
+                "libandroid",
                 "libgui_shim_miuicamera",
                 "libvndksupport",
                 "libcamera_client",
